@@ -1,0 +1,38 @@
+[
+  {
+    "title": "Medication safety",
+    "text": "Keep an updated list of prescription medicines, non-prescription medicines and supplements. Ask a pharmacist about unclear instructions and potential interactions.",
+    "source": "MedlinePlus",
+    "url": "https://medlineplus.gov/ency/patientinstructions/000535.htm"
+  },
+  {
+    "title": "Suspected medication overdose",
+    "text": "Suspected poisoning or excessive medication intake requires prompt professional assessment, even when symptoms are absent.",
+    "source": "AIIMS",
+    "url": "https://aiims.edu/index.php/en/npic_intro"
+  },
+  {
+    "title": "Poisoning emergency",
+    "text": "Collapse, seizures, severe breathing difficulty and unresponsiveness require emergency medical assistance. Avoid inducing vomiting after suspected poisoning.",
+    "source": "Poison Control",
+    "url": "https://www.poison.org/first-aid-for-poisonings"
+  },
+  {
+    "title": "Antibiotics and viral infections",
+    "text": "Antibiotics treat certain bacterial infections rather than viral illnesses. Unnecessary antibiotic use can cause adverse effects and contribute to antimicrobial resistance.",
+    "source": "CDC",
+    "url": "https://www.cdc.gov/antibiotic-use/about/"
+  },
+  {
+    "title": "Common cold",
+    "text": "A common cold can cause coughing, nasal discharge and throat discomfort. Similar symptoms may occur with influenza or COVID-19, so symptoms alone may not establish the cause.",
+    "source": "CDC",
+    "url": "https://www.cdc.gov/common-cold/treatment/"
+  },
+  {
+    "title": "Missed medication dose",
+    "text": "If medication instructions are unclear or a dose has been missed, consult a pharmacist or healthcare provider rather than adjusting the amount independently.",
+    "source": "MedlinePlus",
+    "url": "https://medlineplus.gov/ency/patientinstructions/000600.htm"
+  }
+]

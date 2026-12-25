@@ -1,0 +1,53 @@
+,precision,recall,f1-score,support
+Acute COPD exacerbation / infection,1.0,1.0,1.0,228.0
+Acute dystonic reactions,1.0,1.0,1.0,340.0
+Acute laryngitis,1.0,1.0,1.0,311.0
+Acute otitis media,1.0,1.0,1.0,362.0
+Acute pulmonary edema,1.0,1.0,1.0,234.0
+Acute rhinosinusitis,0.9651162790697675,0.8645833333333334,0.9120879120879121,192.0
+Allergic sinusitis,1.0,1.0,1.0,227.0
+Anaphylaxis,1.0,1.0,1.0,416.0
+Anemia,1.0,1.0,1.0,659.0
+Atrial fibrillation,1.0,1.0,1.0,269.0
+Boerhaave,1.0,1.0,1.0,204.0
+Bronchiectasis,1.0,1.0,1.0,227.0
+Bronchiolitis,1.0,1.0,1.0,2.0
+Bronchitis,1.0,1.0,1.0,366.0
+Bronchospasm / acute asthma exacerbation,1.0,1.0,1.0,205.0
+Chagas,1.0,1.0,1.0,140.0
+Chronic rhinosinusitis,0.9133333333333333,0.9785714285714285,0.9448275862068966,280.0
+Cluster headache,1.0,1.0,1.0,293.0
+Croup,1.0,1.0,1.0,47.0
+Ebola,1.0,1.0,1.0,13.0
+Epiglottitis,1.0,1.0,1.0,215.0
+GERD,1.0,1.0,1.0,355.0
+Guillain-Barré syndrome,1.0,1.0,1.0,263.0
+HIV (initial infection),1.0,1.0,1.0,385.0
+Influenza,1.0,1.0,1.0,337.0
+Inguinal hernia,1.0,1.0,1.0,251.0
+Larygospasm,1.0,1.0,1.0,75.0
+Localized edema,1.0,1.0,1.0,375.0
+Myasthenia gravis,1.0,1.0,1.0,226.0
+Myocarditis,1.0,1.0,1.0,162.0
+PSVT,1.0,1.0,1.0,241.0
+Pancreatic neoplasm,1.0,1.0,1.0,261.0
+Panic attack,1.0,1.0,1.0,339.0
+Pericarditis,1.0,1.0,1.0,294.0
+Pneumonia,1.0,1.0,1.0,340.0
+Possible NSTEMI / STEMI,1.0,0.9968652037617555,0.9984301412872841,319.0
+Pulmonary embolism,1.0,1.0,1.0,391.0
+Pulmonary neoplasm,1.0,1.0,1.0,171.0
+SLE,1.0,1.0,1.0,146.0
+Sarcoidosis,1.0,1.0,1.0,341.0
+Scombroid food poisoning,1.0,1.0,1.0,254.0
+Spontaneous pneumothorax,1.0,1.0,1.0,136.0
+Spontaneous rib fracture,1.0,1.0,1.0,77.0
+Stable angina,0.9877551020408163,1.0,0.9938398357289527,242.0
+Tuberculosis,1.0,1.0,1.0,203.0
+URTI,1.0,1.0,1.0,907.0
+Unstable angina,0.9965986394557823,0.9898648648648649,0.9932203389830508,296.0
+Viral pharyngitis,1.0,1.0,1.0,779.0
+Whooping cough,1.0,1.0,1.0,57.0
+accuracy,0.9973240169478926,0.9973240169478926,0.9973240169478926,0.9973240169478926
+macro avg,0.9972000684469327,0.9965282618475793,0.9967837921284509,13453.0
+weighted avg,0.9974032253688783,0.9973240169478926,0.9972998051672374,13453.0
